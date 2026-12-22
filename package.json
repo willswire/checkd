@@ -12,7 +12,7 @@
 	},
 	"devDependencies": {
 		"@vitest/coverage-v8": "^4.0.18",
-		"typescript": "^5.9.3",
+		"typescript": "^7.1.2",
 		"vitest": "^4.0.1",
 		"wrangler": "^4.68.1"
 	},

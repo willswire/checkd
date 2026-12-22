@@ -10,7 +10,7 @@
 		"type-check": "generate-types && tsc"
 	},
 	"devDependencies": {
-		"typescript": "^5.9.3",
+		"typescript": "^7.1.2",
 		"wrangler": "^4.68.1"
 	}
 }
