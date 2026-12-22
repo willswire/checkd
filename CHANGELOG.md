@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.2](https://github.com/willswire/checkd/compare/v2.0.1...v2.0.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** resolve open security advisories ([3960d5c](https://github.com/willswire/checkd/commit/3960d5c2994a04f2ab4343c1ae1eb74ea0fbbb31))
+
 ## [2.0.1](https://github.com/willswire/checkd/compare/2.0.0...v2.0.1) (2026-02-26)
 
 
