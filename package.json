@@ -11,10 +11,10 @@
 		"type-check": "generate-types && tsc"
 	},
 	"devDependencies": {
-		"@vitest/coverage-v8": "^4.0.18",
+		"@vitest/coverage-v8": "^5.1.2",
 		"typescript": "^7.1.2",
-		"vitest": "^4.0.1",
-		"wrangler": "^4.68.1"
+		"vitest": "^5.1.2",
+		"wrangler": "^4.177.0"
 	},
 	"dependencies": {
 		"jose": "^6.1.3"
